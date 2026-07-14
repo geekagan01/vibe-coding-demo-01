@@ -1,0 +1,15 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/src/generated/prisma
+/generated
+/dist
+/coverage
+
+# Local SQLite dev database
+dev.db
+dev.db-journal
+
+# Local Claude Code settings
+.claude/settings.local.json
